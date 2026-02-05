@@ -8,13 +8,8 @@ Sou um desenvolvedor **Full Stack** com 1 ano de experiência, trabalhando com *
 
 - 💻 Trabalho com desenvolvimento de sistemas web com foco em **soluções empresariais**;
 - 🗂 Experiência com **sistemas de gestão documental** e fluxos internos personalizados;
-- 💳 Integração com **gateways de pagamento**, incluindo autenticação, conciliação e segurança;
 - 🗺️ Conexão com **APIs externas** como **Google Maps** para geolocalização e rotas;
 - 🔐 Aplicação de **boas práticas de segurança e criptografia**, incluindo autenticação multifator e JWT;
-- ☁️ Experiência em **deploys e gerenciamento na nuvem (Azure)**;
-- 🤖 Criação de **chats inteligentes com IA**, fluxos automatizados e sistemas de resposta automática;
-- 💬 Integração com **WhatsApp** e ferramentas para automatizar atendimentos e notificações;
-- ⚙️ Automatização de tarefas com foco em produtividade e escalabilidade de sistemas.
 
 ---
 
@@ -33,8 +28,8 @@ Sou um desenvolvedor **Full Stack** com 1 ano de experiência, trabalhando com *
 Se você está procurando por um desenvolvedor dedicado, com foco em qualidade, organização e entrega, estou aberto a **freelas** e **parcerias** para novos projetos.  
 Entre em contato comigo por aqui mesmo no GitHub ou através das redes abaixo:
 
-- 📧 **Email:** Felipesantana87146520@gmail.com  
-- 💼 **LinkedIn:** [linkedin.com/in/luisfelipedev](https://linkedin.com/in/luisfelipedev)
+- 📧 **Email:** pedro.chagas1818@gmail.com  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/pedro-gabriel-144287321/
 
 ---
 
